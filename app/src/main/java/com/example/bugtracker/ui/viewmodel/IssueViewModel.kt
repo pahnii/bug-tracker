@@ -45,10 +45,13 @@ class IssueViewModel(
     init {
         syncNow()
     }
-
     fun setTitle(value: String) {
-        savedState["title"] = value
+        savedState["title"] = value.take(1000)
     }
+
+//    fun setTitle(value: String) {
+//        savedState["title"] = value
+//    }
 
     fun setDescription(value: String) {
         savedState["description"] = value
