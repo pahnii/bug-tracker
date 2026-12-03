@@ -42,6 +42,9 @@ class IssueViewModel(
         savedState.getStateFlow<String?>(
             "editingId", null
         )
+    init {
+        syncNow()
+    }
 
     fun setTitle(value: String) {
         savedState["title"] = value
